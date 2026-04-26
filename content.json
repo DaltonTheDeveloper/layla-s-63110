@@ -1,0 +1,19 @@
+{
+  "name": "Layla's",
+  "tagline": "Your neighborhood favorite.",
+  "about": "Welcome to Layla's. We're proud to serve Saint Louis.",
+  "services": [],
+  "phone": "",
+  "address": "4317 Manchester Avenue, Saint Louis, MO, 63110",
+  "city": "Saint Louis",
+  "state": "MO",
+  "zip": "63110",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#b6cefb",
+    "accent": "#09657c"
+  },
+  "recommended_domain": "laylas.us",
+  "template": "bold"
+}
